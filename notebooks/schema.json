@@ -1,0 +1,74 @@
+{
+  "entity_types": {
+    "ORGANIZATION": "Companies, labs, and institutions building or deploying agents",
+    "AGENT": "Named autonomous AI agents or agent frameworks (e.g. AutoGPT, Devin)",
+    "AGENT_FRAMEWORK": "Named frameworks/libraries for building or orchestrating agents (e.g. LangChain, LangGraph, CopilotKit)",
+    "PROTOCOL": "Named agent interoperability standards (e.g. MCP, A2A)",
+    "PLATFORM": "Software platforms or marketplaces agents run on or integrate with",
+    "TOOL": "External tools/APIs agents call at runtime",
+    "MODEL": "Underlying foundation models powering an agent",
+    "PERSON": "Named individuals (founders, researchers, spokespeople)"
+  },
+  "relations": {
+    "DEVELOPS": {
+      "subject": "ORGANIZATION",
+      "object": "AGENT"
+    },
+    "OFFERS": {
+      "subject": "ORGANIZATION",
+      "object": [
+        "MODEL",
+        "TOOL",
+        "PLATFORM",
+        "AGENT_FRAMEWORK"
+      ]
+    },
+    "IMPLEMENTS_PROTOCOL": {
+      "subject": "AGENT",
+      "object": "PROTOCOL"
+    },
+    "SUPPORTS_PROTOCOL": {
+      "subject": "PLATFORM",
+      "object": "PROTOCOL"
+    },
+    "INTEGRATES_WITH": {
+      "subject": "AGENT",
+      "object": "PLATFORM"
+    },
+    "USES_TOOL": {
+      "subject": "AGENT",
+      "object": "TOOL"
+    },
+    "BUILT_WITH": {
+      "subject": "AGENT",
+      "object": "AGENT_FRAMEWORK"
+    },
+    "MANAGES_AGENT": {
+      "subject": "AGENT",
+      "object": "AGENT"
+    },
+    "ORCHESTRATES": {
+      "subject": "AGENT",
+      "object": "TOOL"
+    },
+    "POWERED_BY": {
+      "subject": "AGENT",
+      "object": "MODEL"
+    },
+    "PARTNERS_WITH": {
+      "subject": "ORGANIZATION",
+      "object": "ORGANIZATION"
+    },
+    "ANNOUNCED": {
+      "subject": "ORGANIZATION",
+      "object": [
+        "AGENT",
+        "MODEL"
+      ]
+    },
+    "ACQUIRED": {
+      "subject": "ORGANIZATION",
+      "object": "ORGANIZATION"
+    }
+  }
+}

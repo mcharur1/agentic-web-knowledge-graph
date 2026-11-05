@@ -1,0 +1,1230 @@
+[
+  {
+    "entity_id": "org:openai",
+    "canonical_name": "OpenAI",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "OpenAI"
+    ]
+  },
+  {
+    "entity_id": "org:anthropic",
+    "canonical_name": "Anthropic",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Anthropic"
+    ]
+  },
+  {
+    "entity_id": "org:google",
+    "canonical_name": "Google",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Google"
+    ]
+  },
+  {
+    "entity_id": "org:google_cloud",
+    "canonical_name": "Google Cloud",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Google Cloud"
+    ]
+  },
+  {
+    "entity_id": "org:microsoft",
+    "canonical_name": "Microsoft",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Microsoft"
+    ]
+  },
+  {
+    "entity_id": "org:huawei",
+    "canonical_name": "Huawei",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Huawei"
+    ]
+  },
+  {
+    "entity_id": "org:huawei_cloud",
+    "canonical_name": "Huawei Cloud",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Huawei Cloud"
+    ]
+  },
+  {
+    "entity_id": "org:replit",
+    "canonical_name": "Replit",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Replit"
+    ]
+  },
+  {
+    "entity_id": "org:databricks",
+    "canonical_name": "Databricks",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Databricks"
+    ]
+  },
+  {
+    "entity_id": "org:adobe",
+    "canonical_name": "Adobe",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Adobe"
+    ]
+  },
+  {
+    "entity_id": "org:salesforce",
+    "canonical_name": "Salesforce",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Salesforce"
+    ]
+  },
+  {
+    "entity_id": "org:github",
+    "canonical_name": "GitHub",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "GitHub"
+    ]
+  },
+  {
+    "entity_id": "org:yugabyte",
+    "canonical_name": "Yugabyte",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Yugabyte"
+    ]
+  },
+  {
+    "entity_id": "org:deepseek",
+    "canonical_name": "DeepSeek",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "DeepSeek"
+    ]
+  },
+  {
+    "entity_id": "org:deepmind",
+    "canonical_name": "DeepMind",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "DeepMind",
+      "Google DeepMind"
+    ]
+  },
+  {
+    "entity_id": "org:hugging_face",
+    "canonical_name": "Hugging Face",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Hugging Face",
+      "HuggingFace"
+    ]
+  },
+  {
+    "entity_id": "org:shopify",
+    "canonical_name": "Shopify",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Shopify"
+    ]
+  },
+  {
+    "entity_id": "org:mistral_ai",
+    "canonical_name": "Mistral AI",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Mistral AI",
+      "Mistral"
+    ]
+  },
+  {
+    "entity_id": "org:uber",
+    "canonical_name": "Uber",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Uber"
+    ]
+  },
+  {
+    "entity_id": "org:linux_foundation",
+    "canonical_name": "Linux Foundation",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Linux Foundation",
+      "LinuxFoundation"
+    ]
+  },
+  {
+    "entity_id": "org:xai",
+    "canonical_name": "xAI",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "xAI"
+    ]
+  },
+  {
+    "entity_id": "org:morgan_stanley",
+    "canonical_name": "Morgan Stanley",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Morgan Stanley",
+      "MorganStanley"
+    ]
+  },
+  {
+    "entity_id": "org:palantir",
+    "canonical_name": "Palantir",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Palantir"
+    ]
+  },
+  {
+    "entity_id": "org:y_combinator",
+    "canonical_name": "Y Combinator",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Y Combinator",
+      "YCombinator"
+    ]
+  },
+  {
+    "entity_id": "org:waymo",
+    "canonical_name": "Waymo",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Waymo"
+    ]
+  },
+  {
+    "entity_id": "org:cohere",
+    "canonical_name": "Cohere",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Cohere"
+    ]
+  },
+  {
+    "entity_id": "org:elevenlabs",
+    "canonical_name": "ElevenLabs",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "ElevenLabs"
+    ]
+  },
+  {
+    "entity_id": "org:scale_ai",
+    "canonical_name": "Scale AI",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Scale AI",
+      "ScaleAI"
+    ]
+  },
+  {
+    "entity_id": "org:coreweave",
+    "canonical_name": "CoreWeave",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "CoreWeave"
+    ]
+  },
+  {
+    "entity_id": "org:confluent",
+    "canonical_name": "Confluent",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Confluent"
+    ]
+  },
+  {
+    "entity_id": "org:meta_ai",
+    "canonical_name": "Meta AI",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Meta AI",
+      "MetaAI"
+    ]
+  },
+  {
+    "entity_id": "org:sony",
+    "canonical_name": "Sony",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Sony"
+    ]
+  },
+  {
+    "entity_id": "org:moonshot_ai",
+    "canonical_name": "Moonshot AI",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Moonshot AI",
+      "MoonshotAI"
+    ]
+  },
+  {
+    "entity_id": "org:sourcegraph",
+    "canonical_name": "Sourcegraph",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Sourcegraph"
+    ]
+  },
+  {
+    "entity_id": "org:nvidia",
+    "canonical_name": "NVIDIA",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "NVIDIA"
+    ]
+  },
+  {
+    "entity_id": "org:aws",
+    "canonical_name": "AWS",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "AWS",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "entity_id": "org:amazon",
+    "canonical_name": "Amazon",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Amazon"
+    ]
+  },
+  {
+    "entity_id": "org:gitlab",
+    "canonical_name": "GitLab",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "GitLab"
+    ]
+  },
+  {
+    "entity_id": "org:red_hat",
+    "canonical_name": "Red Hat",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Red Hat"
+    ]
+  },
+  {
+    "entity_id": "org:pwc",
+    "canonical_name": "PwC",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "PwC"
+    ]
+  },
+  {
+    "entity_id": "org:cognition",
+    "canonical_name": "Cognition",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Cognition"
+    ]
+  },
+  {
+    "entity_id": "org:anysphere",
+    "canonical_name": "Anysphere",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Anysphere"
+    ]
+  },
+  {
+    "entity_id": "org:sambanova",
+    "canonical_name": "SambaNova",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "SambaNova"
+    ]
+  },
+  {
+    "entity_id": "org:informatica",
+    "canonical_name": "Informatica",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Informatica"
+    ]
+  },
+  {
+    "entity_id": "org:grammarly",
+    "canonical_name": "Grammarly",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Grammarly"
+    ]
+  },
+  {
+    "entity_id": "org:apple",
+    "canonical_name": "Apple",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Apple"
+    ]
+  },
+  {
+    "entity_id": "org:meta",
+    "canonical_name": "Meta",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Meta"
+    ]
+  },
+  {
+    "entity_id": "org:perplexity",
+    "canonical_name": "Perplexity",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Perplexity"
+    ]
+  },
+  {
+    "entity_id": "org:minimax",
+    "canonical_name": "MiniMax",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "MiniMax"
+    ]
+  },
+  {
+    "entity_id": "org:grafana_labs",
+    "canonical_name": "Grafana Labs",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Grafana Labs"
+    ]
+  },
+  {
+    "entity_id": "org:agentic_ai_foundation",
+    "canonical_name": "Agentic AI Foundation",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Agentic AI Foundation"
+    ]
+  },
+  {
+    "entity_id": "org:wiz",
+    "canonical_name": "Wiz",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Wiz"
+    ]
+  },
+  {
+    "entity_id": "org:groq",
+    "canonical_name": "Groq",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Groq"
+    ]
+  },
+  {
+    "entity_id": "org:ibm",
+    "canonical_name": "IBM",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "IBM"
+    ]
+  },
+  {
+    "entity_id": "org:stripe",
+    "canonical_name": "Stripe",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Stripe"
+    ]
+  },
+  {
+    "entity_id": "org:oracle",
+    "canonical_name": "Oracle",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Oracle"
+    ]
+  },
+  {
+    "entity_id": "org:mozilla",
+    "canonical_name": "Mozilla",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Mozilla"
+    ]
+  },
+  {
+    "entity_id": "org:cisco",
+    "canonical_name": "Cisco",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Cisco"
+    ]
+  },
+  {
+    "entity_id": "org:servicenow",
+    "canonical_name": "ServiceNow",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "entity_id": "org:snowflake",
+    "canonical_name": "Snowflake",
+    "entity_type": "ORGANIZATION",
+    "aliases": [
+      "Snowflake"
+    ]
+  },
+  {
+    "entity_id": "proto:mcp",
+    "canonical_name": "MCP",
+    "entity_type": "PROTOCOL",
+    "aliases": [
+      "MCP",
+      "Model Context Protocol"
+    ]
+  },
+  {
+    "entity_id": "proto:a2a",
+    "canonical_name": "A2A",
+    "entity_type": "PROTOCOL",
+    "aliases": [
+      "A2A",
+      "Agent2Agent"
+    ]
+  },
+  {
+    "entity_id": "proto:web_mcp",
+    "canonical_name": "Web MCP",
+    "entity_type": "PROTOCOL",
+    "aliases": [
+      "Web MCP",
+      "WebMCP"
+    ]
+  },
+  {
+    "entity_id": "framework:langchain",
+    "canonical_name": "LangChain",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "LangChain"
+    ]
+  },
+  {
+    "entity_id": "framework:langgraph",
+    "canonical_name": "LangGraph",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "LangGraph"
+    ]
+  },
+  {
+    "entity_id": "framework:copilotkit",
+    "canonical_name": "CopilotKit",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "CopilotKit"
+    ]
+  },
+  {
+    "entity_id": "framework:n8n",
+    "canonical_name": "n8n",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "n8n"
+    ]
+  },
+  {
+    "entity_id": "framework:agent_development_kit",
+    "canonical_name": "Agent Development Kit",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "Agent Development Kit",
+      "AgentDevelopmentKit"
+    ]
+  },
+  {
+    "entity_id": "framework:docker_sandboxes",
+    "canonical_name": "Docker Sandboxes",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "Docker Sandboxes"
+    ]
+  },
+  {
+    "entity_id": "framework:autogen",
+    "canonical_name": "AutoGen",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "AutoGen"
+    ]
+  },
+  {
+    "entity_id": "framework:llamaindex",
+    "canonical_name": "LlamaIndex",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "LlamaIndex"
+    ]
+  },
+  {
+    "entity_id": "framework:crew_ai",
+    "canonical_name": "Crew.ai",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "Crew.ai"
+    ]
+  },
+  {
+    "entity_id": "framework:microsoft_agent_framework",
+    "canonical_name": "Microsoft Agent Framework",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "Microsoft Agent Framework",
+      "MicrosoftAgentFramework"
+    ]
+  },
+  {
+    "entity_id": "framework:claude_skills",
+    "canonical_name": "Claude Skills",
+    "entity_type": "AGENT_FRAMEWORK",
+    "aliases": [
+      "Claude Skills"
+    ]
+  },
+  {
+    "entity_id": "platform:vertex_ai",
+    "canonical_name": "Vertex AI",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Vertex AI",
+      "VertexAI"
+    ]
+  },
+  {
+    "entity_id": "platform:google_agentspace",
+    "canonical_name": "Google Agentspace",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Google Agentspace",
+      "GoogleAgentspace"
+    ]
+  },
+  {
+    "entity_id": "platform:azure_ai_foundry",
+    "canonical_name": "Azure AI Foundry",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Azure AI Foundry",
+      "AzureAIFoundry"
+    ]
+  },
+  {
+    "entity_id": "platform:kubernetes",
+    "canonical_name": "Kubernetes",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "entity_id": "platform:slack",
+    "canonical_name": "Slack",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Slack"
+    ]
+  },
+  {
+    "entity_id": "platform:cloudflare",
+    "canonical_name": "Cloudflare",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Cloudflare"
+    ]
+  },
+  {
+    "entity_id": "platform:hubspot",
+    "canonical_name": "HubSpot",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "HubSpot"
+    ]
+  },
+  {
+    "entity_id": "platform:vercel",
+    "canonical_name": "Vercel",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Vercel"
+    ]
+  },
+  {
+    "entity_id": "platform:figma",
+    "canonical_name": "Figma",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Figma"
+    ]
+  },
+  {
+    "entity_id": "platform:amazon_bedrock",
+    "canonical_name": "Amazon Bedrock",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Amazon Bedrock",
+      "AmazonBedrock"
+    ]
+  },
+  {
+    "entity_id": "platform:agentforce",
+    "canonical_name": "Agentforce",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Agentforce"
+    ]
+  },
+  {
+    "entity_id": "platform:openrouter",
+    "canonical_name": "OpenRouter",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "OpenRouter"
+    ]
+  },
+  {
+    "entity_id": "platform:agentcore",
+    "canonical_name": "AgentCore",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "AgentCore"
+    ]
+  },
+  {
+    "entity_id": "platform:looker",
+    "canonical_name": "Looker",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Looker"
+    ]
+  },
+  {
+    "entity_id": "platform:azure",
+    "canonical_name": "Azure",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Azure"
+    ]
+  },
+  {
+    "entity_id": "platform:lovable",
+    "canonical_name": "Lovable",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Lovable"
+    ]
+  },
+  {
+    "entity_id": "platform:azure_openai",
+    "canonical_name": "Azure OpenAI",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Azure OpenAI"
+    ]
+  },
+  {
+    "entity_id": "platform:azure_devops",
+    "canonical_name": "Azure DevOps",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Azure DevOps"
+    ]
+  },
+  {
+    "entity_id": "platform:gemini_enterprise",
+    "canonical_name": "Gemini Enterprise",
+    "entity_type": "PLATFORM",
+    "aliases": [
+      "Gemini Enterprise"
+    ]
+  },
+  {
+    "entity_id": "model:claude",
+    "canonical_name": "Claude",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Claude"
+    ]
+  },
+  {
+    "entity_id": "model:chatgpt",
+    "canonical_name": "ChatGPT",
+    "entity_type": "MODEL",
+    "aliases": [
+      "ChatGPT"
+    ]
+  },
+  {
+    "entity_id": "model:gemini",
+    "canonical_name": "Gemini",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Gemini"
+    ]
+  },
+  {
+    "entity_id": "model:gemini_2",
+    "canonical_name": "Gemini 2",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Gemini 2"
+    ]
+  },
+  {
+    "entity_id": "model:gpt",
+    "canonical_name": "GPT",
+    "entity_type": "MODEL",
+    "aliases": [
+      "GPT"
+    ]
+  },
+  {
+    "entity_id": "model:gpt_3",
+    "canonical_name": "GPT-3",
+    "entity_type": "MODEL",
+    "aliases": [
+      "GPT-3",
+      "GPT3"
+    ]
+  },
+  {
+    "entity_id": "model:gpt_4",
+    "canonical_name": "GPT-4",
+    "entity_type": "MODEL",
+    "aliases": [
+      "GPT-4",
+      "GPT4"
+    ]
+  },
+  {
+    "entity_id": "model:gpt_4o",
+    "canonical_name": "GPT-4o",
+    "entity_type": "MODEL",
+    "aliases": [
+      "GPT-4o",
+      "GPT4o"
+    ]
+  },
+  {
+    "entity_id": "model:gpt_5",
+    "canonical_name": "GPT-5",
+    "entity_type": "MODEL",
+    "aliases": [
+      "GPT-5",
+      "GPT5"
+    ]
+  },
+  {
+    "entity_id": "model:o1",
+    "canonical_name": "o1",
+    "entity_type": "MODEL",
+    "aliases": [
+      "o1"
+    ]
+  },
+  {
+    "entity_id": "model:o3",
+    "canonical_name": "o3",
+    "entity_type": "MODEL",
+    "aliases": [
+      "o3"
+    ]
+  },
+  {
+    "entity_id": "model:llama",
+    "canonical_name": "Llama",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Llama"
+    ]
+  },
+  {
+    "entity_id": "model:llama_3",
+    "canonical_name": "Llama 3",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Llama 3",
+      "Llama3"
+    ]
+  },
+  {
+    "entity_id": "model:llama_4",
+    "canonical_name": "Llama 4",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Llama 4",
+      "Llama4"
+    ]
+  },
+  {
+    "entity_id": "model:claude_sonnet",
+    "canonical_name": "Claude Sonnet",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Claude Sonnet",
+      "Sonnet"
+    ]
+  },
+  {
+    "entity_id": "model:claude_haiku",
+    "canonical_name": "Claude Haiku",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Claude Haiku",
+      "Haiku"
+    ]
+  },
+  {
+    "entity_id": "model:grok",
+    "canonical_name": "Grok",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Grok"
+    ]
+  },
+  {
+    "entity_id": "model:gemma",
+    "canonical_name": "Gemma",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Gemma"
+    ]
+  },
+  {
+    "entity_id": "model:nemotron",
+    "canonical_name": "Nemotron",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Nemotron",
+      "Llama Nemotron"
+    ]
+  },
+  {
+    "entity_id": "model:kimi",
+    "canonical_name": "Kimi",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Kimi"
+    ]
+  },
+  {
+    "entity_id": "model:sora",
+    "canonical_name": "Sora",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Sora"
+    ]
+  },
+  {
+    "entity_id": "model:qwen3",
+    "canonical_name": "Qwen3",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Qwen3"
+    ]
+  },
+  {
+    "entity_id": "model:imagen",
+    "canonical_name": "Imagen",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Imagen"
+    ]
+  },
+  {
+    "entity_id": "model:genie",
+    "canonical_name": "Genie",
+    "entity_type": "MODEL",
+    "aliases": [
+      "Genie"
+    ]
+  },
+  {
+    "entity_id": "agent:github_copilot",
+    "canonical_name": "GitHub Copilot",
+    "entity_type": "AGENT",
+    "aliases": [
+      "GitHub Copilot",
+      "CoPilot"
+    ]
+  },
+  {
+    "entity_id": "agent:claude_code",
+    "canonical_name": "Claude Code",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Claude Code",
+      "ClaudeCode"
+    ]
+  },
+  {
+    "entity_id": "agent:microsoft_copilot",
+    "canonical_name": "Microsoft Copilot",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Microsoft Copilot",
+      "Microsoft 365 Copilot"
+    ]
+  },
+  {
+    "entity_id": "agent:devin",
+    "canonical_name": "Devin",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Devin"
+    ]
+  },
+  {
+    "entity_id": "agent:manus",
+    "canonical_name": "Manus",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Manus",
+      "Manus AI"
+    ]
+  },
+  {
+    "entity_id": "agent:harvey",
+    "canonical_name": "Harvey",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Harvey"
+    ]
+  },
+  {
+    "entity_id": "agent:claude_cowork",
+    "canonical_name": "Claude Cowork",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Claude Cowork",
+      "ClaudeCowork"
+    ]
+  },
+  {
+    "entity_id": "agent:amazon_q",
+    "canonical_name": "Amazon Q",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Amazon Q"
+    ]
+  },
+  {
+    "entity_id": "agent:gemini_code_assist",
+    "canonical_name": "Gemini Code Assist",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Gemini Code Assist"
+    ]
+  },
+  {
+    "entity_id": "agent:gemini_cli",
+    "canonical_name": "Gemini CLI",
+    "entity_type": "AGENT",
+    "aliases": [
+      "Gemini CLI"
+    ]
+  },
+  {
+    "entity_id": "tool:nvidia_drive",
+    "canonical_name": "NVIDIA DRIVE",
+    "entity_type": "TOOL",
+    "aliases": [
+      "NVIDIA DRIVE"
+    ]
+  },
+  {
+    "entity_id": "tool:jetson",
+    "canonical_name": "Jetson",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Jetson"
+    ]
+  },
+  {
+    "entity_id": "tool:omniverse",
+    "canonical_name": "Omniverse",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Omniverse"
+    ]
+  },
+  {
+    "entity_id": "tool:cloud_endpoints",
+    "canonical_name": "Cloud Endpoints",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Cloud Endpoints"
+    ]
+  },
+  {
+    "entity_id": "tool:notebooklm",
+    "canonical_name": "NotebookLM",
+    "entity_type": "TOOL",
+    "aliases": [
+      "NotebookLM"
+    ]
+  },
+  {
+    "entity_id": "tool:deep_research",
+    "canonical_name": "Deep Research",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Deep Research",
+      "DeepResearch"
+    ]
+  },
+  {
+    "entity_id": "tool:cursor",
+    "canonical_name": "Cursor",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Cursor"
+    ]
+  },
+  {
+    "entity_id": "tool:windsurf",
+    "canonical_name": "Windsurf",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Windsurf"
+    ]
+  },
+  {
+    "entity_id": "tool:vllm",
+    "canonical_name": "vLLM",
+    "entity_type": "TOOL",
+    "aliases": [
+      "vLLM"
+    ]
+  },
+  {
+    "entity_id": "tool:pytorch",
+    "canonical_name": "PyTorch",
+    "entity_type": "TOOL",
+    "aliases": [
+      "PyTorch"
+    ]
+  },
+  {
+    "entity_id": "tool:neo4j",
+    "canonical_name": "Neo4j",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Neo4j"
+    ]
+  },
+  {
+    "entity_id": "tool:ollama",
+    "canonical_name": "Ollama",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Ollama"
+    ]
+  },
+  {
+    "entity_id": "tool:prometheus",
+    "canonical_name": "Prometheus",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Prometheus"
+    ]
+  },
+  {
+    "entity_id": "tool:grafana",
+    "canonical_name": "Grafana",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Grafana"
+    ]
+  },
+  {
+    "entity_id": "tool:langsmith",
+    "canonical_name": "LangSmith",
+    "entity_type": "TOOL",
+    "aliases": [
+      "LangSmith"
+    ]
+  },
+  {
+    "entity_id": "tool:pinecone",
+    "canonical_name": "Pinecone",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Pinecone"
+    ]
+  },
+  {
+    "entity_id": "tool:tableau",
+    "canonical_name": "Tableau",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Tableau"
+    ]
+  },
+  {
+    "entity_id": "tool:apache_kafka",
+    "canonical_name": "Apache Kafka",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Apache Kafka"
+    ]
+  },
+  {
+    "entity_id": "tool:google_analytics",
+    "canonical_name": "Google Analytics",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Google Analytics",
+      "GoogleAnalytics"
+    ]
+  },
+  {
+    "entity_id": "tool:tpu",
+    "canonical_name": "TPU",
+    "entity_type": "TOOL",
+    "aliases": [
+      "TPU"
+    ]
+  },
+  {
+    "entity_id": "tool:google_antigravity",
+    "canonical_name": "Google Antigravity",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Google Antigravity",
+      "Antigravity"
+    ]
+  },
+  {
+    "entity_id": "tool:bolt",
+    "canonical_name": "Bolt",
+    "entity_type": "TOOL",
+    "aliases": [
+      "Bolt"
+    ]
+  }
+]
