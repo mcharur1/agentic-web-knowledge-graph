@@ -4,6 +4,10 @@ A pipeline that turns about 47,000 news articles about AI into a knowledge graph
 
 Course project, Computational Language Technologies (HSLU), Agentic Web track.
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?logo=spacy&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-4C78A8)
+
 ![Knowledge graph of AI companies, models and tools](docs/knowledge_graph.png)
 
 *The main cluster of the graph (81 entities). Node size shows the number of connections; color shows the entity type.* An interactive version is in [`docs/knowledge_graph.html`](docs/knowledge_graph.html). GitHub does not display HTML files, so download it and open it in a browser. Hover over a line to read the sentence that supports the relationship.
