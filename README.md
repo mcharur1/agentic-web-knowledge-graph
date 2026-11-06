@@ -1,7 +1,7 @@
 # Who's Building the Agentic Web? A Knowledge Graph from News Articles
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?logo=spacy&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX-4C78A8)
+![NLP](https://img.shields.io/badge/NLP-555555?style=flat-square)
 
 A pipeline that turns about 47,000 news articles about AI into a knowledge graph of who builds what and who works with whom, and tracks how coverage changes over time.
 
