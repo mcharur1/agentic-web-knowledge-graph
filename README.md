@@ -5,8 +5,6 @@
 
 A pipeline that turns about 47,000 news articles about AI into a knowledge graph of who builds what and who works with whom, and tracks how coverage changes over time.
 
-Course project, Computational Language Technologies (HSLU), Agentic Web track.
-
 ![Knowledge graph of AI companies, models and tools](docs/knowledge_graph.png)
 
 *The main cluster of the graph (81 entities). Node size shows the number of connections; color shows the entity type.* An interactive version is in [`docs/knowledge_graph.html`](docs/knowledge_graph.html). GitHub does not display HTML files, so download it and open it in a browser. Hover over a line to read the sentence that supports the relationship.
